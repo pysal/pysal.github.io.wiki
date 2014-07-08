@@ -16,8 +16,8 @@ Then, install jekyll and rdiscount:
 
 `sudo gem install jekyll rdiscount`
 
-Finally, run Jekyll tjeko serve the website. 
-Add the `--watch` tag if you would like to have jekyll monitor the directory for changes and update the site:
+Finally, run Jekyll to serve the website. 
+Add the `--watch` tag if you would like to have Jekyll monitor the directory for changes and update the site:
 
 `jekyll serve --watch`
 
