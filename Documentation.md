@@ -6,7 +6,7 @@ To add to Upcoming Events, News, or Funding, edit their [markdown](http://daring
 
 ##Building the Website Locally
 
-To build and serve the website locally, you must have [Jekyll](http://jekyllrb.com/) and [rdiscount](http://github.com/davidfstr/rdiscount) installed. Both of these packages require [Ruby](https://www.ruby-lang.org/en/downloads/). 
+To build and serve the website locally, you must have [Jekyll](http://jekyllrb.com/) and [rdiscount](http://github.com/davidfstr/rdiscount) installed. Both of these packages require [Ruby 1.9.2](https://www.ruby-lang.org/en/downloads/). 
 
 To build the website locally, first clone the repository to your computer:
 
