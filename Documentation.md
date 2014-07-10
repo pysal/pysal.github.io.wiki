@@ -2,7 +2,7 @@ This site is built using [Github Pages](http://pages.github.io) and [Jekyll](htt
 
 ##Updating the Website
 
-To add to Upcoming Events, News, or Funding, edit their [markdown](http://daringfireball.net/projects/markdown) files in the `/_includes` directory.
+To modify existing pages, edit their corresponding [markdown](http://daringfireball.net/projects/markdown) files in the `/_includes` directory.
 
 ##Building the Website Locally
 
