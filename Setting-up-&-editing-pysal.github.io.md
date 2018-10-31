@@ -1,4 +1,4 @@
-This project uses a static site generator and git submodules to keep the build scripts and the user-facing html separate. The *parent*, github.com/pysal/pysal.site, contains all of the build & styling scripts to construct the *submodule*, github.com/pysal/pysal.github.io. 
+This project uses a static site generator and git submodules to keep the build scripts and the user-facing html separate. The *parent*, [pysal/pysal.site](https://github.com/pysal/pysal.site), contains all of the build & styling scripts to construct the *submodule*, [pysal/pysal.github.io](https://github.com/pysal/pysal.github.io). 
 
 # Setting up the repository
 
