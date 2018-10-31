@@ -2,12 +2,14 @@ This project uses a static site generator and git submodules to keep the build s
 
 # Setting up the repository
 
-First, you need to clone the `pysal.site` repository:
+First, you need to fork 2 repos [pysal/pysal.site](https://github.com/pysal/pysal.site) and [pysal/pysal.github.io](https://github.com/pysal/pysal.github.io).
+
+Then, clone the [pysal/pysal.site](https://github.com/pysal/pysal.site) repository:
 ```
 git clone --recurse-submodules git@github.com:pysal/pysal.site
 ```
 This sets up your local repository with the *parent* module, `pysal.site`, and the *submodule*, `pysal.github.io`. This takes `pysal.site`'s version of both the *parent* and the *submodule*.<sup>[1](#submod)</sup>
-Then, enter the *parent* directory:
+Then, enter the *parent* directory locally:
 ```
 cd pysal.site/
 ```
@@ -53,11 +55,11 @@ git commit -m 'update the submodule'
 
 The website source is stored in `pysal.site/source`. 
 
-* make html
-* cd build/html
-* commit all the changes inside build/html/ : git add . and then git commit
-* push the local changes to your remote copy git push sjsrey master
-* create a pr for the public website
+* `make html`
+* `cd build/html`
+* commit all the changes inside build/html/ : `git add .` and then `git commit`
+* push the local changes to your remote copy `git push ljwolf master`
+* create a Pull request for the public website
 * Once you've made a bunch of commits to the public website, check that back into the `pysal.site` by `git add build/html && git commit -m 'updating submodule'`. 
 
 
