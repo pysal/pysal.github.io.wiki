@@ -26,7 +26,7 @@ git remote rename origin upstream
 ```
 and I would also add my *fork* of `pysal.site`:
 ```
-git remote add wolf git@github.com:ljwolf/pysal.site.git
+git remote add wolf git@github.com:ljwolf/pysal.site
 ```
 Then, I would do the same for the submodule:
 ```
