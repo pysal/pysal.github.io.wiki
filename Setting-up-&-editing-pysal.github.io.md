@@ -58,6 +58,16 @@ The website source is stored in `pysal.site/source`.
 * You should update the rst files in the folder `pysal.site/source` to make changes to the website content. 
 * Once the change is made, run `make html` to generate new html files in the `pysal.site/build/html` folder. 
 * Then `cd build/html`, and commit all the changes inside build/html/ : `git add .`.
+
+
+**Error sjsrey is hitting at this point**
+```
+(libpysal) src/pysal.site - [master●] » cd build/html
+(libpysal) build/html - [master●] » git add .
+fatal: in unpopulated submodule 'build/html'
+(libpysal) build/html - [master●] » 
+```
+
 * Run `git commit` and `git push ljwolf master` to push the local changes to your remote copy. 
 * Create a Pull Request for [pysal/pysal.github.io](https://github.com/pysal/pysal.github.io).
 * Once you've made a bunch of commits to the [pysal/pysal.github.io](https://github.com/pysal/pysal.github.io), check that back into the *parent* `pysal.site` by `cd ../../ & git add . && git commit -m 'updating submodule' && git push ljwolf master` and create a Pull Request for [pysal/pysal.site](https://github.com/pysal/pysal.site). 
