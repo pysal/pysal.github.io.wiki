@@ -34,7 +34,7 @@ cd build/html
 git remote rename origin upstream
 git remote add wolf git@github.com:ljwolf/pysal.github.io
 ```
-Note that I've added the `pysal.github.io` as a *submodule* remote, not `pysal.site`. This is because the *submodule* refers to `pysal.github.io`, and contains only the static `html` and `css` files that get output by `sphinx`. 
+Note that I've added the `pysal.github.io` as a *submodule* remote, not `pysal.site`. This is because the *submodule* refers to `pysal.github.io`, and contains only the static `html` and `css` files that get output by `sphinx` in the main `pysal.site`.
 
 # Checking for updates to the submodule
 
