@@ -55,12 +55,12 @@ git commit -m 'update the submodule'
 
 The website source is stored in `pysal.site/source`. 
 
-* `make html`
-* `cd build/html`
-* commit all the changes inside build/html/ : `git add .` and then `git commit`
-* push the local changes to your remote copy `git push ljwolf master`
-* create a Pull request for the public website
-* Once you've made a bunch of commits to the public website, check that back into the `pysal.site` by `git add build/html && git commit -m 'updating submodule'`. 
+* You should update the rst files in this folder to make changes to the website content. 
+* Once the change is made, run `make html` to generate new html files in the `pysal.site/source/build/html` folder. 
+* Then `cd build/html`, and commit all the changes inside build/html/ : `git add .`.
+* Run `git commit` and `git push ljwolf master` to push the local changes to your remote copy. 
+* Create a Pull Request for [pysal/pysal.github.io](https://github.com/pysal/pysal.github.io).
+* Once you've made a bunch of commits to the [pysal/pysal.github.io](https://github.com/pysal/pysal.github.io), check that back into the *parent* `pysal.site` by `cd ../../ & git add . && git commit -m 'updating submodule' && git push ljwolf master` and create a Pull Request for [pysal/pysal.site](https://github.com/pysal/pysal.site). 
 
 
 ***
