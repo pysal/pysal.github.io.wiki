@@ -6,7 +6,7 @@ First, you need to clone the `pysal.site` repository:
 ```
 git clone --recurse-submodules git@github.com:pysal/pysal.site
 ```
-This sets up your local repository with the *parent* module, `pysal.site`, and the *submodule`, pysal.github.io`. This takes `pysal.site`'s version of both the *parent* and the *submodule*.<sup>[1](#submod)</sup>
+This sets up your local repository with the *parent* module, `pysal.site`, and the *submodule*, `pysal.github.io`. This takes `pysal.site`'s version of both the *parent* and the *submodule*.<sup>[1](#submod)</sup>
 Then, enter the *parent* directory:
 ```
 cd pysal.site/
