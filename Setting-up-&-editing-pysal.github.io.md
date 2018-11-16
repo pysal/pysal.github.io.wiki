@@ -38,6 +38,21 @@ git remote add wolf git@github.com:ljwolf/pysal.github.io
 ```
 Note that I've added the `pysal.github.io` as a *submodule* remote, not `pysal.site`. This is because the *submodule* refers to `pysal.github.io`, and contains only the static `html` and `css` files that get output by `sphinx` in the main `pysal.site`.
 
+## Dealing with detached head with submodules
+
+One thing to note about submodules is that by default they are first initialized into a detached head state. We can overcome the issue by creating a new branch `temp` in the *submodule*, then go back to the `master` branch, merge the branch `temp` to `master`:
+```
+cd build/html
+git checkout -b temp
+git checkout master
+git merge temp
+```
+Now you are in the `master` branch. You can delete the `temp` branch since you won't need it:
+
+```
+git branch -D temp
+```
+ 
 # Checking for updates to the submodule
 
 Sometimes, the *parent* might not know that the *submodule* has changed. To check for changes to the submodule, make sure to grab its latest changes. First, though, make sure you're in `pysal.site/build/html`.<sup>[2](#locations)</sup> Then,
